@@ -27,6 +27,12 @@ The personal portfolio can go deeper than the UBI company website:
 | SignalCore | Research UI |
 | Tshepo Sealetsa Studio | Concept |
 
+## Architecture and workflow diagrams
+
+Every project should have one clear primary visual, but the visual type must fit the project. Use software architecture diagrams for systems with verified component boundaries, workflow diagrams for automation and operational processes, website maps for client websites, and concept journeys for design prototypes.
+
+The editable Mermaid sources are maintained in the UBI website repository under `docs/design/project-diagrams/`. Portfolio visuals should be exported from those reviewed sources, not recreated independently with conflicting labels. The diagram must distinguish implemented, in-progress and planned components. Do not depict a planned integration or conceptual boundary as an operational feature.
+
 ## Asset conventions
 
 Use stable, lowercase project directories and descriptive filenames:
